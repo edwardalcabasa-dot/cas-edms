@@ -1,0 +1,536 @@
+/* ============================================
+   Faculty Submission Report Page
+   Glassmorphism Design
+   ============================================ */
+
+/* Back Link */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+}
+
+.back-link:hover {
+    gap: 0.75rem;
+    opacity: 0.9;
+}
+
+/* Page Title */
+.page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    margin: 0.5rem 0 0.25rem 0;
+}
+
+.page-subtitle {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+}
+
+/* Header Actions */
+.header-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary, .btn-notify, .btn-export {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.875rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #8b7355, #a08968);
+    color: white;
+    box-shadow: 0 4px 12px rgba(139, 115, 85, 0.2);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #a08968, #8b7355);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139, 115, 85, 0.4);
+}
+
+.btn-notify {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+.btn-notify:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-export {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+}
+
+.btn-export:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+}
+
+/* Filters Card */
+.filters-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.filter-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+.filter-item label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #2c2416;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.filter-select, .filter-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid rgba(139, 115, 85, 0.2);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 1rem;
+    color: #2c2416;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.filter-select {
+    cursor: pointer;
+}
+
+.filter-select:hover, .filter-input:hover {
+    border-color: rgba(139, 115, 85, 0.4);
+}
+
+.filter-select:focus, .filter-input:focus {
+    outline: none;
+    border-color: #8b7355;
+    box-shadow: 0 0 0 3px rgba(139, 115, 85, 0.1);
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.stat-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-info h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c2416;
+    margin: 0 0 0.25rem 0;
+}
+
+.stat-info p {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #6c5f4d;
+    margin: 0 0 0.25rem 0;
+}
+
+.stat-detail {
+    font-size: 0.75rem;
+    color: #8b7355;
+    font-weight: 500;
+}
+
+/* Submission Table Section */
+.submission-table-section {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.submission-table-section:hover {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+.section-header {
+    padding: 1.5rem 2rem;
+    background: rgba(139, 115, 85, 0.08);
+    border-bottom: 2px solid rgba(139, 115, 85, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.section-title i {
+    font-size: 1.5rem;
+    color: #8b7355;
+}
+
+.section-title h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2c2416;
+    margin: 0;
+}
+
+.faculty-count {
+    padding: 0.625rem 1.25rem;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: 700;
+    background: rgba(139, 115, 85, 0.15);
+    color: #8b7355;
+    border: 2px solid rgba(139, 115, 85, 0.3);
+}
+
+/* Table Wrapper */
+.table-wrapper {
+    overflow-x: auto;
+    padding: 2rem;
+}
+
+.submission-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.submission-table thead tr {
+    background: rgba(139, 115, 85, 0.08);
+}
+
+.submission-table th {
+    padding: 1rem 1rem;
+    text-align: left;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #2c2416;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid rgba(139, 115, 85, 0.15);
+    white-space: nowrap;
+}
+
+.submission-table tbody tr {
+    border-bottom: 1px solid rgba(139, 115, 85, 0.1);
+    transition: all 0.3s ease;
+}
+
+.submission-table tbody tr:hover {
+    background: rgba(139, 115, 85, 0.05);
+}
+
+.submission-table td {
+    padding: 1rem 1rem;
+    font-size: 0.9375rem;
+    color: #2c2416;
+    vertical-align: middle;
+}
+
+/* Faculty Name Cell */
+.faculty-name {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 600;
+}
+
+.faculty-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #8b7355, #a08968);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.submitted {
+    color: #28a745;
+    font-weight: 700;
+}
+
+.pending {
+    color: #dc3545;
+    font-weight: 700;
+}
+
+/* Compliance Cell */
+.compliance-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.compliance-text {
+    font-weight: 700;
+    font-size: 0.9375rem;
+}
+
+.mini-progress {
+    height: 6px;
+    background: rgba(139, 115, 85, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 80px;
+}
+
+.mini-progress-fill {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 1s ease;
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.status-badge.complete {
+    background: rgba(40, 167, 69, 0.15);
+    color: #28a745;
+    border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.status-badge.on-track {
+    background: rgba(79, 172, 254, 0.15);
+    color: #4facfe;
+    border: 1px solid rgba(79, 172, 254, 0.3);
+}
+
+.status-badge.at-risk {
+    background: rgba(255, 193, 7, 0.15);
+    color: #e0a800;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.status-badge.behind {
+    background: rgba(220, 53, 69, 0.15);
+    color: #dc3545;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-action {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.875rem;
+}
+
+.btn-action.view {
+    background: rgba(79, 172, 254, 0.15);
+    color: #4facfe;
+}
+
+.btn-action.view:hover {
+    background: rgba(79, 172, 254, 0.25);
+    transform: translateY(-2px);
+}
+
+.btn-action.remind {
+    background: rgba(255, 193, 7, 0.15);
+    color: #e0a800;
+}
+
+.btn-action.remind:hover {
+    background: rgba(255, 193, 7, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .filter-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .header-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .btn-notify, .btn-export {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .filter-row {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .table-wrapper {
+        padding: 1rem;
+    }
+
+    .submission-table {
+        font-size: 0.875rem;
+    }
+
+    .submission-table th,
+    .submission-table td {
+        padding: 0.75rem 0.5rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .sidebar, .header-actions, .back-link, .filters-card {
+        display: none !important;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .submission-table-section {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+
+    .action-buttons {
+        display: none;
+    }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.filters-card {
+    animation: fadeInUp 0.5s ease;
+}
+
+.stat-card {
+    animation: fadeInUp 0.6s ease backwards;
+}
+
+.stat-card:nth-child(1) { animation-delay: 0.05s; }
+.stat-card:nth-child(2) { animation-delay: 0.1s; }
+.stat-card:nth-child(3) { animation-delay: 0.15s; }
+.stat-card:nth-child(4) { animation-delay: 0.2s; }
+.stat-card:nth-child(5) { animation-delay: 0.25s; }
+.stat-card:nth-child(6) { animation-delay: 0.3s; }
+
+.submission-table-section {
+    animation: fadeInUp 0.7s ease backwards;
+    animation-delay: 0.35s;
+}

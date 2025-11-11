@@ -1,0 +1,329 @@
+/* ============================================
+   View Faculty Profile - Detailed View
+   Glassmorphism Design
+   ============================================ */
+
+/* Back Link */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.back-link:hover {
+    gap: 0.75rem;
+    opacity: 0.9;
+}
+
+/* Profile Header Card */
+.profile-header-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.profile-header-content {
+    padding: 2rem;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    position: relative;
+    background: linear-gradient(135deg, rgba(139, 115, 85, 0.05) 0%, rgba(160, 137, 104, 0.05) 100%);
+}
+
+.profile-avatar-large {
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #8b7355, #a08968);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.profile-avatar-large img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-header-info {
+    flex: 1;
+}
+
+.profile-name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #2c2416;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.profile-rank {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #8b7355;
+    margin-bottom: 0.25rem;
+}
+
+.profile-department {
+    font-size: 1rem;
+    color: #6c5f4d;
+    margin-bottom: 0.75rem;
+}
+
+.profile-badges {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.badge i {
+    font-size: 0.625rem;
+}
+
+.badge-success {
+    background: rgba(40, 167, 69, 0.15);
+    color: #28a745;
+    border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.badge-warning {
+    background: rgba(255, 193, 7, 0.15);
+    color: #e0a800;
+    border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.badge-info {
+    background: rgba(139, 115, 85, 0.15);
+    color: #8b7355;
+    border: 1px solid rgba(139, 115, 85, 0.3);
+}
+
+/* Profile Details Grid */
+.profile-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.detail-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    padding: 0;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    border-color: rgba(139, 115, 85, 0.3);
+}
+
+.detail-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.detail-card-header {
+    padding: 1.5rem;
+    background: rgba(139, 115, 85, 0.08);
+    border-bottom: 2px solid rgba(139, 115, 85, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.detail-card-header i {
+    font-size: 1.5rem;
+    color: #8b7355;
+}
+
+.detail-card-header h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2c2416;
+    margin: 0;
+}
+
+.detail-card-body {
+    padding: 1.5rem;
+}
+
+.detail-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(139, 115, 85, 0.05);
+    border-radius: 12px;
+    margin-bottom: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.detail-item:last-child {
+    margin-bottom: 0;
+}
+
+.detail-item:hover {
+    background: rgba(139, 115, 85, 0.1);
+}
+
+.detail-item > i {
+    color: #8b7355;
+    font-size: 1.25rem;
+    width: 24px;
+    text-align: center;
+    flex-shrink: 0;
+    margin-top: 0.25rem;
+}
+
+.detail-content {
+    flex: 1;
+}
+
+.detail-content label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #6c5f4d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.25rem;
+}
+
+.detail-content p {
+    font-size: 1rem;
+    color: #2c2416;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.detail-text {
+    font-size: 1rem;
+    color: #2c2416;
+    line-height: 1.8;
+    margin: 0;
+    white-space: pre-wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .profile-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-card.full-width {
+        grid-column: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-header-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+    }
+
+    .profile-avatar-large {
+        width: 90px;
+        height: 90px;
+        font-size: 2rem;
+    }
+
+    .profile-name {
+        font-size: 1.5rem;
+    }
+
+    .profile-rank {
+        font-size: 1rem;
+    }
+
+    .profile-department {
+        font-size: 0.9rem;
+    }
+
+    .profile-badges {
+        justify-content: center;
+    }
+
+    .detail-card-header {
+        padding: 1rem;
+    }
+
+    .detail-card-header h2 {
+        font-size: 1.125rem;
+    }
+
+    .detail-card-body {
+        padding: 1rem;
+    }
+
+    .detail-item {
+        padding: 0.875rem;
+    }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile-header-card {
+    animation: fadeInUp 0.5s ease;
+}
+
+.detail-card {
+    animation: fadeInUp 0.6s ease backwards;
+}
+
+.detail-card:nth-child(1) { animation-delay: 0.1s; }
+.detail-card:nth-child(2) { animation-delay: 0.15s; }
+.detail-card:nth-child(3) { animation-delay: 0.2s; }
+.detail-card:nth-child(4) { animation-delay: 0.25s; }
+.detail-card:nth-child(5) { animation-delay: 0.3s; }
+.detail-card:nth-child(6) { animation-delay: 0.35s; }
+.detail-card:nth-child(7) { animation-delay: 0.4s; }
+.detail-card:nth-child(8) { animation-delay: 0.45s; }
+.detail-card:nth-child(9) { animation-delay: 0.5s; }
+.detail-card:nth-child(10) { animation-delay: 0.55s; }

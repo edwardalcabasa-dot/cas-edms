@@ -1,0 +1,529 @@
+/* ============================================
+   EDMS - Modern Aesthetic Login Design
+   Clean, Balanced & Professional
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Modern Soft Color Palette */
+    --bg-primary: #D5DBC4;
+    --bg-white: #FFFFFF;
+    --text-dark: #2C3E50;
+    --text-light: #6B7280;
+    --accent-soft: #A8B5A0;
+    --border-color: #E5E7EB;
+    --shadow-soft: rgba(0, 0, 0, 0.08);
+    --shadow-medium: rgba(0, 0, 0, 0.12);
+
+    /* Typography */
+    --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 600;
+}
+
+body {
+    font-family: var(--font-primary);
+    background: var(--bg-primary);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* ============================================
+   Main Container - Balanced Layout
+   ============================================ */
+
+.login-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 650px;
+    background: var(--bg-white);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px var(--shadow-soft);
+}
+
+/* ============================================
+   Left Panel - Carousel (50% width)
+   ============================================ */
+
+.carousel-section {
+    flex: 1;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 50px;
+    position: relative;
+}
+
+.carousel-wrapper {
+    width: 100%;
+    max-width: 480px;
+}
+
+.carousel {
+    position: relative;
+    min-height: 320px;
+}
+
+.carousel-slide {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+}
+
+.carousel-slide.active {
+    display: block;
+    opacity: 1;
+    animation: slideIn 0.6s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide-content {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.slide-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    height: 80px;
+}
+
+.slide-icon svg {
+    width: 80px;
+    height: 80px;
+}
+
+.slide-content h2 {
+    font-size: 28px;
+    font-weight: var(--font-weight-bold);
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.slide-content p {
+    font-size: 16px;
+    color: var(--text-light);
+    line-height: 1.7;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* Carousel Controls */
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #D1D5DB;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.carousel-dot:hover {
+    background: #9CA3AF;
+    transform: scale(1.2);
+}
+
+.carousel-dot.active {
+    width: 32px;
+    border-radius: 5px;
+    background: var(--text-dark);
+}
+
+/* ============================================
+   Right Panel - Login Form (50% width)
+   ============================================ */
+
+.form-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 50px;
+    background: var(--bg-white);
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-header h1 {
+    font-size: 32px;
+    font-weight: var(--font-weight-bold);
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.form-header p {
+    font-size: 15px;
+    color: var(--text-light);
+    font-weight: var(--font-weight-normal);
+}
+
+/* ============================================
+   Form Styles
+   ============================================ */
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: var(--font-weight-medium);
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    display: flex;
+    align-items: center;
+    pointer-events: none;
+    color: #6B7280;
+    opacity: 0.6;
+}
+
+.input-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 14px 16px 14px 48px;
+    font-size: 15px;
+    font-family: var(--font-primary);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--bg-white);
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+}
+
+.input-wrapper input:focus {
+    outline: none;
+    border-color: var(--accent-soft);
+    box-shadow: 0 0 0 4px rgba(168, 181, 160, 0.1);
+}
+
+.input-wrapper input::placeholder {
+    color: #9CA3AF;
+}
+
+.password-wrapper input {
+    padding-right: 48px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    color: #6B7280;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.toggle-password:hover {
+    opacity: 1;
+}
+
+.toggle-password svg {
+    width: 18px;
+    height: 18px;
+}
+
+.error-message {
+    display: block;
+    color: #EF4444;
+    font-size: 13px;
+    margin-top: 6px;
+    min-height: 18px;
+}
+
+/* Form Actions Row */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--text-light);
+    user-select: none;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+    accent-color: var(--text-dark);
+}
+
+.forgot-password {
+    font-size: 14px;
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: var(--font-weight-medium);
+    transition: color 0.2s;
+}
+
+.forgot-password:hover {
+    color: var(--accent-soft);
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+.btn-login {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: var(--font-weight-medium);
+    color: var(--bg-white);
+    background: var(--text-dark);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.btn-login:hover {
+    background: #1a252f;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px var(--shadow-medium);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 24px 0;
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.divider span {
+    padding: 0 16px;
+}
+
+/* Google Button */
+.btn-google {
+    width: 100%;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: var(--font-weight-medium);
+    color: var(--text-dark);
+    background: var(--bg-white);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.btn-google:hover {
+    background: #F9FAFB;
+    border-color: #D1D5DB;
+    box-shadow: 0 4px 12px var(--shadow-soft);
+}
+
+.btn-google svg {
+    flex-shrink: 0;
+}
+
+.signup-link {
+    text-align: center;
+    font-size: 14px;
+    color: var(--text-light);
+    margin-top: 20px;
+}
+
+.signup-link a {
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: var(--font-weight-medium);
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* Form Messages */
+.form-message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-top: 16px;
+    text-align: center;
+}
+
+.form-message.hidden {
+    display: none;
+}
+
+.form-message.error {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+.form-message.success {
+    background: #D1FAE5;
+    color: #059669;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 968px) {
+    .login-container {
+        flex-direction: column;
+        max-width: 500px;
+    }
+
+    .carousel-section {
+        padding: 40px 30px;
+    }
+
+    .form-section {
+        padding: 40px 30px;
+    }
+
+    .slide-content h2 {
+        font-size: 24px;
+    }
+
+    .slide-content p {
+        font-size: 15px;
+    }
+
+    .carousel {
+        min-height: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+    }
+
+    .login-container {
+        border-radius: 0;
+        min-height: 100vh;
+    }
+
+    .carousel-section,
+    .form-section {
+        padding: 30px 24px;
+    }
+
+    .form-header h1 {
+        font-size: 28px;
+    }
+
+    .slide-icon {
+        font-size: 60px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+/* ============================================
+   Accessibility
+   ============================================ */
+
+button:focus,
+input:focus,
+a:focus {
+    outline: 2px solid var(--accent-soft);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
